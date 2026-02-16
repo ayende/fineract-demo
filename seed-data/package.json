@@ -1,0 +1,15 @@
+{
+  "name": "fineract-seed-data",
+  "version": "1.0.0",
+  "description": "Generate sample data for Apache Fineract",
+  "main": "seed.js",
+  "type": "module",
+  "scripts": {
+    "seed": "node seed.js",
+    "scan-loans": "node loan-actions.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "https": "^1.0.0"
+  }
+}
